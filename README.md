@@ -49,7 +49,7 @@ fetch("https://www.sarkarialarm.com/api/v1/latest-jobs.json")
 
 ```html
 <iframe
-  src="https://www.sarkarialarm.com/embed/jobs.html?cat=all&limit=10&accent=red"
+  src="https://www.sarkarialarm.com/embed/jobs?cat=all&limit=10&accent=red"
   width="100%"
   height="540"
   style="border:0;max-width:680px;border-radius:10px;"
