@@ -17,12 +17,12 @@ Auto-synced daily from [Sarkari Alarm Open Data API](https://www.sarkarialarm.co
 | [RRC ER Apprentice Recruitment 2026](https://www.sarkarialarm.com/post/rrc-er-apprentice-recruitment-2026) | Railway Recruitment Cell, Eastern Railway | 3304 | 21/01/2027 Upto 06 PM Only |
 | [UPPRPB UP Police SI Recruitment 2026](https://www.sarkarialarm.com/post/up-police-si-recruitment-2026-2) | Uttar Pradesh Police Recruitment & Promotion Board | 1668 | 04 January 2027 |
 | [BPSC AEDO Recruitment 2026](https://www.sarkarialarm.com/post/bpsc-aedo-recruitment-2026) | Bihar Public Service Commission | 935 | 31 December 2026 |
-| [UP Anganwadi Barabanki Anganwadi Sahayika Recruitment 2026 – Apply Online for 439 Posts](https://www.sarkarialarm.com/post/up-anganwadi-barabanki-anganwadi-sahayika-recruitment-2026) | UP Anganwadi Barabanki Anganwadi Sahayika | 439 | 05 January 2027 |
+| [DW & CW & EO, Ananthapuramu Recruitment 2026 – Apply Offline for 160 Anganwadi Helper, Anganwadi Worker Posts](https://www.sarkarialarm.com/post/dw-cw-eo-ananthapuramu-recruitment-apply-offline-160-2026) | District Women & Child Welfare & Empowerment Officer, Ananthapuramu | 160 | 8 January 2027 |
+| [UP Anganwadi Barabanki Anganwadi Sahayika Recruitment 2026 – Apply Online for 439 Posts](https://www.sarkarialarm.com/post/up-anganwadi-barabanki-anganwadi-sahayika-recruitment-2026) | UP Anganwadi Barabanki | 439 | 13 Jan 2027 |
 | [Railway RRC WR Apprentice Recruitment 2027](https://www.sarkarialarm.com/post/railway-rrc-wr-apprentice-recruitment-2027) | Railway Recruitment Cell Western Railway | 6473 | 23 January 2027 |
 | [Railway RRC WR Mumbai Apprentices Online Form 2027 for 6473 Post](https://www.sarkarialarm.com/post/railway-rrc-wr-mumbai-apprentices-online-form-6473-2027) | Railway Recruitment Cell, Western Railway | 6473 | 23/01/2027 Upto 05 PM Only. |
 | [UPPRPB UP Police Constable Recruitment 2026](https://www.sarkarialarm.com/post/up-police-constable-recruitment-2026-2) | Uttar Pradesh Police Recruitment and Promotion Board | 2954 | 10/01/2027 |
 | [MPPSC Mining Inspector Recruitment 2026 – Apply Online for 72 Posts](https://www.sarkarialarm.com/post/mppsc-mining-inspector-recruitment-apply-online-72-2026) | Madhya Pradesh Public Service Commission | 72 | 18 April 2027 |
-| [MPPSC State Forest Service Online Form 2027](https://www.sarkarialarm.com/post/mppsc-state-forest-service-online-form-2027) | Madhya Pradesh Public Service Commission | 36 | 08/01/2027 |
 
 ## Latest Official Answer Keys
 
@@ -70,7 +70,7 @@ Auto-synced daily from [Sarkari Alarm Open Data API](https://www.sarkarialarm.co
 | [LIC Golden Jubilee Scholarships 2026](https://www.sarkarialarm.com/post/lic-golden-jubilee-scholarships-2026) | Life Insurance Corporation of India | scholarship | 2026-11-27 |
 | [NTA National Scholarship Portal OTR 2026](https://www.sarkarialarm.com/post/nta-national-scholarship-portal) | National Testing Agency | scholarship | 30-11-2026 |
 | [AICTE Sarswati Scholarship Scheme 2026-27 Notification](https://www.sarkarialarm.com/post/aicte-sarswati-scholarship-scheme-2026-27notification) | All India Council for Technical Education | scholarship | 31 January 2027 |
-| [CM Kamal Yojana 2027](https://www.sarkarialarm.com/post/cm-kamal-yojana-2027) | CM Kamal Yojana 2027 | schemes | 2026-12-31 |
+| [CM Kamal Yojana 2027](https://www.sarkarialarm.com/post/cm-kamal-yojana-2027) | CM Kamal Yojana 2027 | schemes | As per Schedule |
 | [CM Kamal Yojana 2026](https://www.sarkarialarm.com/post/cm-kamal-yojana-2026) | CM Kamal Yojana 2026 | schemes | As per Schedule |
 | [UP CM Kamal Yojana Online Form 2026](https://www.sarkarialarm.com/post/up-cm-kamal-yojana-online-form-2026) | UP CM Kamal Yojana | schemes | As per Schedule |
 | [UP Free Scooty Yojana 2026 \| Rani Lakshmi Bai Scooty Yojana](https://www.sarkarialarm.com/post/up-free-scooty-yojana-rani-lakshmi-bai-scooty-yojana-2026) | UP Free Scooty Yojana 2026 \| Rani Lakshmi Bai Scooty Yojana | schemes | N/A |
