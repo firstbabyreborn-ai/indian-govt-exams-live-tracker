@@ -8,6 +8,7 @@ Auto-synced daily from [Sarkari Alarm Open Data API](https://www.sarkarialarm.co
 
 | Exam / Official Notice | Board / Dept | Vacancies / Status | Last Date / Schedule |
 | --- | --- | --- | --- |
+| [DSSSB Advt 07/2026 Recruitment Notification Out for 1994 Posts, Apply Online for 1355 Nursing Officer & More Posts](https://www.sarkarialarm.com/post/dsssb-advt-07-recruitment-notification-out-1994-posts-2026) | Delhi Subordinate Services Selection Board | 1994 | 05/02/2027 (11:59 PM) |
 | [MP WCD MP Anganwadi Helper, Worker Online Form 2027 for 3125 Post](https://www.sarkarialarm.com/post/mp-anganwadi-helper-worker-online-form-3125-post-2027) | Directorate of Women and Child Development, Madhya Pradesh | 3125 | 11 January 2027 |
 | [Railway RRB Group D Recruitment 2027](https://www.sarkarialarm.com/post/railway-rrb-group-d-recruitment-2027) | Railway Recruitment Board | 35600 | 03 February 2027 Tentative |
 | [RRB Group D Recruitment 2027 - 35,600 Level 1 Vacancies, Check Application Dates](https://www.sarkarialarm.com/post/rrb-group-d-recruitment-35-600-level-1-vacancies-check-2027) | Railway Recruitment Board | 35600 | 15 Feb 2027 |
@@ -16,7 +17,6 @@ Auto-synced daily from [Sarkari Alarm Open Data API](https://www.sarkarialarm.co
 | [RRC ER Apprentice Recruitment 2026](https://www.sarkarialarm.com/post/rrc-er-apprentice-recruitment-2026) | Railway Recruitment Cell, Eastern Railway | 3304 | 21/01/2027 Upto 06 PM Only |
 | [UPPRPB UP Police SI Recruitment 2026](https://www.sarkarialarm.com/post/up-police-si-recruitment-2026-2) | Uttar Pradesh Police Recruitment & Promotion Board | 1668 | 04 January 2027 |
 | [BPSC AEDO Recruitment 2026](https://www.sarkarialarm.com/post/bpsc-aedo-recruitment-2026) | Bihar Public Service Commission | 935 | 31 December 2026 |
-| [DSSSB Advt 07/2026 Recruitment Notification Out for 1994 Posts, Apply Online for 1355 Nursing Officer & More Posts](https://www.sarkarialarm.com/post/dsssb-advt-07-recruitment-notification-out-1994-posts-2026) | Delhi Subordinate Services Selection Board | 399 | 5 February 2027 |
 | [UP Anganwadi Barabanki Anganwadi Sahayika Recruitment 2026 – Apply Online for 439 Posts](https://www.sarkarialarm.com/post/up-anganwadi-barabanki-anganwadi-sahayika-recruitment-2026) | UP Anganwadi Barabanki Anganwadi Sahayika | 439 | 05 January 2027 |
 | [Railway RRC WR Apprentice Recruitment 2027](https://www.sarkarialarm.com/post/railway-rrc-wr-apprentice-recruitment-2027) | Railway Recruitment Cell Western Railway | 6473 | 23 January 2027 |
 | [Railway RRC WR Mumbai Apprentices Online Form 2027 for 6473 Post](https://www.sarkarialarm.com/post/railway-rrc-wr-mumbai-apprentices-online-form-6473-2027) | Railway Recruitment Cell, Western Railway | 6473 | 23/01/2027 Upto 05 PM Only. |
