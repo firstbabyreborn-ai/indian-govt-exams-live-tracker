@@ -1,4 +1,4 @@
-# Indian Government Exams Live Tracker (Updated 2027-01-01)
+# Indian Government Exams Live Tracker (Updated 2027-01-02)
 
 Auto-synced daily from [Sarkari Alarm Open Data API](https://www.sarkarialarm.com/widgets) · [Free CBT Mock Tests](https://www.sarkarialarm.com/mock-test) · [Answer Key Marks Calculator](https://www.sarkarialarm.com/tools/marks-calculator) · [Exam Photo Resizer](https://www.sarkarialarm.com/tools/photo-resizer)
 
@@ -12,17 +12,17 @@ Auto-synced daily from [Sarkari Alarm Open Data API](https://www.sarkarialarm.co
 | [MP WCD MP Anganwadi Helper, Worker Online Form 2027 for 3125 Post](https://www.sarkarialarm.com/post/mp-anganwadi-helper-worker-online-form-3125-post-2027) | Directorate of Women and Child Development, Madhya Pradesh | 3125 | 11 January 2027 |
 | [Railway RRB Group D Recruitment 2027](https://www.sarkarialarm.com/post/railway-rrb-group-d-recruitment-2027) | Railway Recruitment Board | 35600 | 03 February 2027 Tentative |
 | [RRB Group D Recruitment 2027 - 35,600 Level 1 Vacancies, Check Application Dates](https://www.sarkarialarm.com/post/rrb-group-d-recruitment-35-600-level-1-vacancies-check-2027) | Railway Recruitment Board | 35600 | 15 Feb 2027 |
-| [BPSC AEDO Exam Date 2026 Out - Check TRE 4.0 & AEDO Exam Calendar PDF](https://www.sarkarialarm.com/post/bpsc-aedo-exam-date-out-check-tre-4-0-aedo-exam-2026) | Bihar Public Service Commission | 33320 | 2026-12-30 |
-| [MP Anganwadi Recruitment 2026-27– Apply Online for 3,125 Anganwadi Worker and Helper Posts](https://www.sarkarialarm.com/post/mp-anganwadi-recruitment-27-apply-online-3-125-2026) | Directorate of Women and Child Development, Madhya Pradesh | 3125 | 11 January 2027 |
-| [RRC ER Apprentice Recruitment 2026](https://www.sarkarialarm.com/post/rrc-er-apprentice-recruitment-2026) | Railway Recruitment Cell, Eastern Railway | 3304 | 21/01/2027 Upto 06 PM Only |
+| [CRPF Paramedical Staff Recruitment 2027 Notification Out for 502 Posts](https://www.sarkarialarm.com/post/crpf-paramedical-staff-recruitment-notification-out-2027) | Central Reserve Police Force | 502 | 30 January 2027 |
+| [Indian Navy SSC Officer Recruitment 2027 Notification Out for 270 Posts, Jan 2028 Batch](https://www.sarkarialarm.com/post/indian-navy-ssc-officer-recruitment-2027-notification-2028) | Indian Navy | 270 | 04 February 2027 |
+| [UPSSSC Assistant Deputy Controller Online Form 2027 for 105 Post](https://www.sarkarialarm.com/post/upsssc-assistant-deputy-controller-online-form-105-2027) | Uttar Pradesh Subordinate Services Selection Commission | 105 | 05/02/2027 |
 | [CRPF Para Medical Staff Online Form 2027 for 502 Post](https://www.sarkarialarm.com/post/crpf-para-medical-staff-online-form-502-post-2027) | Central Reserve Police Force | 502 | 30/01/2027 |
 | [IAF Airmen Group Y Medical Assistant Online Form 2027 \| Intake 01/2028](https://www.sarkarialarm.com/post/iaf-airmen-group-y-medical-assistant-online-form-2027-2028) | Indian Air Force | 270 | 01/02/2027 |
 | [IAF Indian Air Force Agniveer Vayu Online Form 2027 \| Intake 01/2028](https://www.sarkarialarm.com/post/indian-air-force-agniveer-vayu-online-form-2027-intake-2028) | Indian Air Force | 270 | 01 February 2027 |
 | [DW & CW & EO, Ananthapuramu Recruitment 2026 – Apply Offline for 160 Anganwadi Helper, Anganwadi Worker Posts](https://www.sarkarialarm.com/post/dw-cw-eo-ananthapuramu-recruitment-apply-offline-160-2026) | District Women & Child Welfare & Empowerment Officer, Ananthapuramu | 160 | 8 January 2027 |
 | [UP Anganwadi Barabanki Anganwadi Sahayika Recruitment 2026 – Apply Online for 439 Posts](https://www.sarkarialarm.com/post/up-anganwadi-barabanki-anganwadi-sahayika-recruitment-2026) | UP Anganwadi Barabanki | 439 | 13 Jan 2027 |
-| [UPPRPB UP Police SI Recruitment 2026](https://www.sarkarialarm.com/post/up-police-si-recruitment-2026-2) | Uttar Pradesh Police Recruitment & Promotion Board | 1668 | 04 January 2027 |
-| [Railway RRC WR Apprentice Recruitment 2027](https://www.sarkarialarm.com/post/railway-rrc-wr-apprentice-recruitment-2027) | Railway Recruitment Cell Western Railway | 6473 | 23 January 2027 |
-| [MPPSC Mining Inspector Recruitment 2026 – Apply Online for 72 Posts](https://www.sarkarialarm.com/post/mppsc-mining-inspector-recruitment-apply-online-72-2026) | Madhya Pradesh Public Service Commission | 72 | 18 April 2027 |
+| [BPSC AEDO Exam Date 2026 Out - Check TRE 4.0 & AEDO Exam Calendar PDF](https://www.sarkarialarm.com/post/bpsc-aedo-exam-date-out-check-tre-4-0-aedo-exam-2026) | Bihar Public Service Commission | 33320 | 2026-12-30 |
+| [MP Anganwadi Recruitment 2026-27– Apply Online for 3,125 Anganwadi Worker and Helper Posts](https://www.sarkarialarm.com/post/mp-anganwadi-recruitment-27-apply-online-3-125-2026) | Directorate of Women and Child Development, Madhya Pradesh | 3125 | 11 January 2027 |
+| [RRC ER Apprentice Recruitment 2026](https://www.sarkarialarm.com/post/rrc-er-apprentice-recruitment-2026) | Railway Recruitment Cell, Eastern Railway | 3304 | 21/01/2027 Upto 06 PM Only |
 
 ## Latest Official Answer Keys
 
@@ -30,14 +30,14 @@ Auto-synced daily from [Sarkari Alarm Open Data API](https://www.sarkarialarm.co
 
 | Exam / Official Notice | Board / Dept | Vacancies / Status | Last Date / Schedule |
 | --- | --- | --- | --- |
-| [UPSSSC Forensic Science Laboratory Final Answer Key 2026](https://www.sarkarialarm.com/post/upsssc-forensic-science-laboratory-final-answer-key-2026) | Uttar Pradesh Subordinate Services Selection Commission | 208 | 24 August 2026 Extended |
+| [CISF Constable Tradesmen Answer Key 2026](https://www.sarkarialarm.com/post/cisf-constable-tradesmen-answer-key-2026) | Central Industrial Security Force | 1161 | 03 April 2025 |
+| [Join Indian Navy Indian Navy Civilian Entrance Test INCET Recruitment 2025 Answer Key 2026](https://www.sarkarialarm.com/post/join-indian-navy-indian-navy-civilian-entrance-test-2026) | Indian Navy | 1104 | 18/07/2025 |
+| [UPSSSC Forensic Science Laboratory Final Answer Key 2026](https://www.sarkarialarm.com/post/upsssc-forensic-science-laboratory-final-answer-key-2026) | Uttar Pradesh Subordinate Services Selection Commission | 208 | 24/08/2026 |
 | [UPSSSC Forest Guard Final Answer Key 2026](https://www.sarkarialarm.com/post/upsssc-forest-guard-final-answer-key-2026) | Uttar Pradesh Subordinate Services Selection Commission | 708 | 20/07/2026 |
+| [NTA CSIR UGC NET December 2026 Admit Card](https://www.sarkarialarm.com/post/nta-csir-ugc-net-december-admit-card-2026) | National Testing Agency | answer-key | 09/11/2026 |
 | [SSC CPO SI CAPF Paper-I Admit Card 2026](https://www.sarkarialarm.com/post/ssc-cpo-si-capf-paper-i-admit-card-2026) | Staff Selection Commission | 1871 | 30 September 2026 |
 | [CISF Constable Driver Answer Key 2026](https://www.sarkarialarm.com/post/cisf-constable-driver-answer-key-2026) | Central Industrial Security Force | 1124 | 04 March 2025 |
-| [CISF Constable Tradesmen Answer Key 2026](https://www.sarkarialarm.com/post/cisf-constable-tradesmen-answer-key-2026) | Central Industrial Security Force | 1161 | 03 April 2025 |
 | [SSC CPO SI Paper-II Answer Key 2026](https://www.sarkarialarm.com/post/ssc-cpo-si-paper-ii-answer-key-2026) | Staff Selection Commission | 2861 | 16 October 2025 |
-| [UPPSC PCS Prelims Answer Key 2026 Out – Check GS Paper 1 and Paper 2 Answer Key](https://www.sarkarialarm.com/post/uppsc-pcs-prelims-answer-key-out-check-gs-paper-1-2026) | Uttar Pradesh Public Service Commission | 3548 | 2026-12-12 |
-| [UPESSC TGT Recruitment 2026 Reopened - Apply Online 17,735 Assistant Teacher Posts](https://www.sarkarialarm.com/post/upessc-tgt-recruitment-reopened-apply-online-17-735-2026) | Uttar Pradesh Education Service Selection Commission | 17735 | 05/01/2027 |
 | [HTET Answer Key 2026 \| Teacher Eligibility Test](https://www.sarkarialarm.com/post/htet-answer-key-teacher-eligibility-test-2026) | Board of School Education Haryana | answer-key | 27/11/2026 |
 | [NTA UGC NET Answer Key 2026 Out - Download Provisional Key, Response Sheet & Raise Objection](https://www.sarkarialarm.com/post/ugc-net-answer-key-out-download-provisional-key-2026) | National Testing Agency | answer-key | 28/10/2026 |
 
@@ -48,13 +48,13 @@ Auto-synced daily from [Sarkari Alarm Open Data API](https://www.sarkarialarm.co
 | Exam / Official Notice | Board / Dept | Vacancies / Status | Last Date / Schedule |
 | --- | --- | --- | --- |
 | [UPPRPB UP Police SI Syllabus 2026 Exam Pattern - Download PDF](https://www.sarkarialarm.com/post/up-police-si-syllabus-exam-pattern-download-pdf-2026) | Uttar Pradesh Police Recruitment & Promotion Board | 1668 | 4 January 2027 |
+| [JKSSB Syllabus 2027 Out - Download Health Educator, Sanitary Inspector, Junior Staff Nurse & Other Posts PDF](https://www.sarkarialarm.com/post/jkssb-syllabus-out-download-health-educator-sanitary-2027) | Jammu and Kashmir Services Selection Board | syllabus | 2027-01-02 |
 | [GNDU Assistant Editor Syllabus 2026 Out - Download Theory and Practical Test Exam Pattern PDF](https://www.sarkarialarm.com/post/gndu-assistant-editor-syllabus-out-download-theory-2026) | Guru Nanak Dev University | syllabus | 2026-12-31 |
 | [JMI Non Teaching Syllabus 2026 Out - Download Private Secretary, Stenographer & Other Posts PDF](https://www.sarkarialarm.com/post/jmi-non-teaching-syllabus-out-download-private-2026) | Jamia Millia Islamia | syllabus | 2026-12-31 |
-| [KEA RTO Motor Vehicle Inspector Syllabus 2026 Out - Download RPC & KK Cadre PDF](https://www.sarkarialarm.com/post/kea-rto-motor-vehicle-inspector-syllabus-out-download-2026) | Karnataka Examination Authority | syllabus | 2026-12-30 |
 | [RBI Grade A Syllabus 2026 and Exam Pattern - Subject-Wise Topics](https://www.sarkarialarm.com/post/rbi-grade-syllabus-exam-pattern-subject-wise-topics-2026) | Reserve Bank of India | 40 | 24 December 2026 (6:00 PM) |
 | [CWC Exam Pattern 2026 Out - Download Assistant Manager & Junior Executive Information Handout PDF](https://www.sarkarialarm.com/post/cwc-exam-pattern-out-download-assistant-manager-junior-2026) | Central Warehousing Corporation | 3548 | 2026-12-14 |
 | [CBSE Class 10 English Syllabus 2026-27 - Chapter-Wise Syllabus and Exam Pattern PDF](https://www.sarkarialarm.com/post/cbse-class-10-english-syllabus-27-chapter-wise-2026) | Central Board of Secondary Education | syllabus | 2026-12-01 |
-| [Mumbai Port AEE, Executive Engineer Syllabus 2026 Out - Download Assistant Executive Engineer, Executive Engineer & Other Posts PDF](https://www.sarkarialarm.com/post/mumbai-port-aee-executive-engineer-syllabus-out-2026) | Mumbai Port Authority | syllabus | 2026-12-29 |
+| [KEA RTO Motor Vehicle Inspector Syllabus 2026 Out - Download RPC & KK Cadre PDF](https://www.sarkarialarm.com/post/kea-rto-motor-vehicle-inspector-syllabus-out-download-2026) | Karnataka Examination Authority | syllabus | 2026-12-30 |
 | [All-India Official E-Certificates (Caste, Income, Domicile, EWS, CCC)](https://www.sarkarialarm.com/certificates) | Official State & Central Portals | certificates | Open Year-Round |
 
 ## OTR Registration & Scholarships
@@ -71,9 +71,9 @@ Auto-synced daily from [Sarkari Alarm Open Data API](https://www.sarkarialarm.co
 | [NTA National Scholarship Portal OTR 2026](https://www.sarkarialarm.com/post/nta-national-scholarship-portal) | National Testing Agency | scholarship | 30-11-2026 |
 | [AICTE Sarswati Scholarship Scheme 2026-27 Notification](https://www.sarkarialarm.com/post/aicte-sarswati-scholarship-scheme-2026-27notification) | All India Council for Technical Education | scholarship | 31 January 2027 |
 | [CM Kamal Yojana 2027](https://www.sarkarialarm.com/post/cm-kamal-yojana-2027) | CM Kamal Yojana 2027 | schemes | As per Schedule |
+| [CM Kamal Yojana UP 2027 (2nd Installment - Rs 10,000)](https://www.sarkarialarm.com/post/cm-kamal-yojana-up-2nd-installment-rs-10-000-2027) | CM Kamal Yojana UP 2027 | schemes | As per Schedule |
 | [CM Kamal Yojana 2026](https://www.sarkarialarm.com/post/cm-kamal-yojana-2026) | CM Kamal Yojana 2026 | schemes | As per Schedule |
 | [UP CM Kamal Yojana Online Form 2026](https://www.sarkarialarm.com/post/up-cm-kamal-yojana-online-form-2026) | UP CM Kamal Yojana | schemes | As per Schedule |
-| [UP Free Scooty Yojana 2026 \| Rani Lakshmi Bai Scooty Yojana](https://www.sarkarialarm.com/post/up-free-scooty-yojana-rani-lakshmi-bai-scooty-yojana-2026) | UP Free Scooty Yojana 2026 \| Rani Lakshmi Bai Scooty Yojana | schemes | N/A |
 
 ## 10th & 12th Board Results 2027
 
